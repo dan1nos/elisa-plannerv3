@@ -1,0 +1,16 @@
+{
+  "name": "Planner Elisa V12 Personal Agenda",
+  "short_name": "Planner Elisa",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "description": "Planner Elisa con agenda personale e PDF mensile",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='42' fill='%230f172a'/%3E%3Ctext x='96' y='122' font-size='78' text-anchor='middle' fill='white'%3E%E2%9C%A8%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
